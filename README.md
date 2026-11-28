@@ -3,10 +3,10 @@
 Public, machine-readable engineering benchmarks comparing residential and light-commercial **water filtration systems** (against EPA 4.0 ppt PFAS / well iron tolerances) and **zero-ozone deep-bed activated carbon air purifiers** (sized strictly at 4 Air Changes per Hour / 4 ACH).
 
 ## Datasets Included
-1. **`epa-pfas-2026-water-systems.csv`** (79 verified SKUs) — NSF/ANSI 58 & 53 PFAS drinking-water barriers, whole-house catalytic carbon / redox well tanks, GPM/GPD flow rates, parcel box counts, and 5-year filter TCO.
+1. **`epa-pfas-2026-water-systems.csv`** (136 verified SKUs) — NSF/ANSI 58 & 53 PFAS drinking-water barriers, whole-house catalytic carbon / redox well tanks, GPM/GPD flow rates, parcel box counts, and 5-year filter TCO.
    - Live interactive Lab Report Matcher: https://watercaliber.com/pages/water-lab-matcher
    - Full Engineering Guides (28 articles): https://watercaliber.com/blogs/guides
-2. **`4ach-deep-bed-carbon-air-purifiers.csv`** (73 verified SKUs) — Granular activated carbon weight (lbs), bed depth (inches), Medical/Super HEPA grades, filtered CFM, honest 4 ACH room square footage, and 5-year TCO across Airpura, AllerAir, and Austin Air.
+2. **`4ach-deep-bed-carbon-air-purifiers.csv`** (130 verified SKUs) — Granular activated carbon weight (lbs), bed depth (inches), Medical/Super HEPA grades, filtered CFM, honest 4 ACH room square footage, and 5-year TCO across Airpura, AllerAir, and Austin Air.
    - Live interactive 4 ACH Room & CFM Calculator: https://cleanaircaliber.com/pages/air-pollutant-matcher
    - Full Engineering Guides (28 articles): https://cleanaircaliber.com/blogs/guides
 
